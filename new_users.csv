@@ -1,0 +1,4 @@
+FirstName,LastName,SamAccountName,Title,Department,OU
+Lukas,Weber,l.weber,Buchhalter,Finanzen,"OU=Firma,DC=server,DC=domain"
+Sophie,Bauer,s.bauer,Controller,Finanzen,"OU=Firma,DC=server,DC=domain"
+Jonas,Klein,j.klein,Assistent,Finanzen,"OU=Firma,DC=server,DC=domain"
